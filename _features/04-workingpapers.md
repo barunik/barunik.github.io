@@ -14,10 +14,10 @@ code and package <a href="LINKCODE" target="blank"><i class="fas fa-keyboard"></
 
 <br/>
 
-[Tailoring Portfolio Choice via Quantile-Targeted Policies](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5636510){:target="blank"} (with L.Janasek, A.Sarkany)
-preprint (Oct 2025)<br/>
+[Managing Portfolios Across the Return Distribution](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5636510){:target="blank"} (with L.Janasek, A.Sarkany)
+preprint (Jun 2026)<br/>
 
-**Abstract**: We study the dynamic investment decisions of investors who prioritise specific quantiles of outcomes over their expected values. Downside-focused agents targeting low quantiles reduce risk in states with high variance, while those with a preference for high quantiles concentrate in sleeves with high dispersion when there is potential for upside. These results provide a microfoundation for volatility management, demonstrating that reducing exposure in volatile states is an optimal response for risk-averse investors and rationalising inverse-variance heuristics. We propose a distributional actor-critic algorithm that learns time-consistent policies tailored to these specific risks, irrespective of the utility’s functional form. The quantile value can be mapped onto interpretable tilts, and the performance of empirically chosen portfolios aligns with investors' objectives.
+**Abstract**: We develop a dynamic portfolio-choice framework in which investors target the region of the payoff distribution that the portfolio is designed to improve. Out of sample, the estimated policies form an ordered frontier: the policy focused on the downside delivers the strongest left-tail protection and the highest Sharpe ratio, while the policy focused on the upper quantile earns the highest mean return. The gains over volatility-managed portfolios are concentrated in periods when downside-tail dispersion is high. Evidence from fund flows in income, growth and downside protection products supports the interpretation of the quantile index as a reduced-form mandate measure.
 
 <br/>
 
